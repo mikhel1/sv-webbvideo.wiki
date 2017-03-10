@@ -1,0 +1,1 @@
+OVP är en förkortning av Online Video Platform. Malmö stads använder Brightcove Video Cloud som OVP.
